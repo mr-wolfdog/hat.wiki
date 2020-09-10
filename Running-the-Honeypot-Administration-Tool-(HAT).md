@@ -1,7 +1,3 @@
-# Running the Honeypot Administration Tool (HAT)
-The intent of this page is to offer some examples of execution of the HAT.
-
-
 ## Honeypot Administration Tool Overview
 The Honeypot Administration Tool (HAT) is a tool created by and for the Malware Evaluation Team (MET) to more efficiently perform some of the administration tasks required by the honeypots used for capturing malware samples from the wild. The HAT has several capabilities available for use currently, and more can be added in each update. Some of these capabilities can be used by standard system users, while some can only be used by system administrators (because these capabilities require system administrator/superuser permissions).
 
